@@ -53,10 +53,6 @@ swift run
 
 Or open the project in Xcode and run the `GameBridge` scheme (`Cmd + R`).
 
-## Important Notes
-
-~~ Apple GPTK**: Due to file size and licensing restrictions, GPTK binaries are not stored in the source repository. GPTK3 is bundled in the release binary. GPTK 4 support is planned for a future update. ~~
-
 ## Known Issues and Limitations
 
 - **DXVK HUD**: The DXVK performance overlay does not work. Use MetalHUD with D3DMetal or DXMT instead.
