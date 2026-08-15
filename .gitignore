@@ -1,0 +1,28 @@
+.DS_Store
+/.build
+/Packages
+xcuserdata/
+DerivedData/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
+
+# GPTK3/4
+Sources/GameBridge/Resources/GPTK3
+
+#dmg
+GameBridge.dmg
+
+/.vscode
+
+
+# mtl
+MTLGPUFamilyApple7_0
+
+# build release
+GameBridge-*.zip
+*.app/
+
+#tests
+TestsGameBridge.app/
+*.zip
